@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width initial-scale=1.0" />
+    <meta name="keywords" content="Doctor " />
+    <link href="style2.css" rel="stylesheet" />
+  </head>
+  <body class="child">
+    <a href="doctors.html" class="back-button">
+  <img src="images/back.png" width="50px" alt="رجوع" class="back-icon">
+  <span class="back-text">back</span>
+</a>
+
+     <input type="text" id="search" placeholder="ابحث عن طبيب......" onkeyup="searchDoctor()">
+
+    <div class="cards">
+      <div class="doctor-card">
+        <img src="images/doctor (1).png">
+        <h2 class="doctor-name">د. أحمد عادل صادق</h2>
+        <p>العنوان: مغاغة-شارع المحطة</p>
+        <p>للتواصل:01003518769</p>
+        <img src="images/graph.png">
+      </div>
+      <div class="doctor-card">
+        <img src="images/doctor (1).png">
+        <h2 class="doctor-name">د. مايكل جبران</h2>
+        <p>العنوان: مغاغة- شارع السلام</p>
+        <p>للتواصل:01221149846</p>
+        <img src="images/graph.png">
+      </div>
+      <div class="doctor-card">
+        <img src="images/doctor (1).png">
+        <h2 class="doctor-name">د. محمد يحيى الشمي</h2>
+        <p>العنوان: مغاغة-شارع طه حسين</p>
+        <p>للتواصل: 01140882383</p>
+        <img src="images/graph.png">
+      </div>
+      <div class="doctor-card">
+        <img src="images/doctor (1).png">
+        <h2 class="doctor-name">د. طارق منصور</h2>
+        <p>العنوان: مغاغة-شارع الجمهورية</p>
+        <p>للتواصل: 01112528839</p>
+        <img src="images/graph.png">
+      </div>
+      <div class="doctor-card">
+        <img src="images/doctor (1).png">
+        <h2 class="doctor-name">د. حسام فهمي</h2>
+        <p>العنوان: مغاغة-شارع الجمهورية</p>
+        <p>للتواصل: 01145201781</p>
+        <img src="images/graph.png">
+      </div>
+      <div class="doctor-card">
+        <img src="images/doctor (1).png">
+        <h2 class="doctor-name">د. ممدوح أبو الروس</h2>
+        <p>العنوان: مغاغة-شارع الجمهورية</p>
+        <p>للتواصل: 01002047572</p>
+        <img src="images/graph.png">
+      </div>
+    </div>
+    <!--Add-->
+<div style="border: 2px solid black ;   border-radius: 20px; padding: 5px; margin-top:10px ;">
+  <h2 style="text-align:center;">إضافة دكتور</h2>
+
+<div class="add-form">
+  <input type="text" id="doctorName" placeholder="اسم الدكتور">
+  <input type="text" id="doctorAddress" placeholder="عنوان العيادة">
+  <input type="text" id="doctorPhone" placeholder="رقم الهاتف">
+  <button onclick="addDoctor()">Add Doctor</button>
+</div>
+
+<br><br></div>
+
+<!-------------------------->
+     <script src="script.js"></script>
+  </body>
+</html>

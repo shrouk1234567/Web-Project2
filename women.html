@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width initial-scale=1.0" />
+    <meta name="keywords" content="Doctor " />
+    <link href="style2.css" rel="stylesheet" />
+  </head>
+  <body class="child">
+    <a href="doctors.html" class="back-button">
+  <img src="images/back.png" width="50px" alt="رجوع" class="back-icon">
+  <span class="back-text">back</span>
+</a>
+
+     <input type="text" id="search" placeholder="ابحث عن طبيب......" onkeyup="searchDoctor()">
+
+    <div class="cards">
+      <div class="doctor-card">
+        <img src="images/doctor.png">
+        <h2 class="doctor-name">د. أم هاشم جمال</h2>
+        <p>العنوان: مغاغة-شارع طه حسين</p>
+        <p>للتواصل:01117174519</p>
+        <img src="images/graph.png">
+      </div>
+      <div class="doctor-card">
+        <img src="images/doctor.png">
+        <h2 class="doctor-name">د. ريمون ميلاد عطية</h2>
+        <p>العنوان: مغاغة- شارع ناعوم أمام جامع قاسم المصري</p>
+        <p>للتواصل:01228983829</p>
+        <img src="images/graph.png">
+      </div>
+      <div class="doctor-card">
+        <img src="images/doctor (1).png">
+        <h2 class="doctor-name">د. سعد الجيلاني</h2>
+        <p>العنوان: مغاغة-شارع الدسوقي</p>
+        <p>للتواصل: 01068700595</p>
+        <img src="images/graph.png">
+      </div>
+      <div class="doctor-card">
+        <img src="images/doctor (1).png">
+        <h2 class="doctor-name">د. محمد أحمد زين</h2>
+        <p>العنوان: مغاغة-شارع الشبان المسلمين</p>
+        <p>للتواصل: 01229367096</p>
+        <img src="images/graph.png">
+      </div>
+      <div class="doctor-card">
+        <img src="images/doctor (1).png">
+        <h2 class="doctor-name">د. محمد توفيق جادالرب</h2>
+        <p>العنوان: مغاغة-شارع طه حسين</p>
+        <p>للتواصل: 3555220</p>
+        <img src="images/graph.png">
+      </div>
+      <div class="doctor-card">
+        <img src="images/doctor (1).png">
+        <h2 class="doctor-name">د. محمد حكيم</h2>
+        <p>العنوان: مغاغة-شارع السلام</p>
+        <p>للتواصل: 01111994686</p>
+        <img src="images/graph.png">
+      </div>
+    </div>
+    <!--Add-->
+<div style="border: 2px solid black ;   border-radius: 20px; padding: 5px; margin-top:10px ;">
+  <h2 style="text-align:center;">إضافة دكتور</h2>
+
+<div class="add-form">
+  <input type="text" id="doctorName" placeholder="اسم الدكتور">
+  <input type="text" id="doctorAddress" placeholder="عنوان العيادة">
+  <input type="text" id="doctorPhone" placeholder="رقم الهاتف">
+  <button onclick="addDoctor()">Add Doctor</button>
+</div>
+
+<br><br></div>
+
+<!-------------------------->
+     <script src="script.js"></script>
+  </body>
+</html>

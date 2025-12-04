@@ -1,0 +1,181 @@
+body {
+  background: #c9e7f4;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+/*========Search bar=========*/
+input{
+  padding: 10px;
+  border-radius: 20px;
+  color: #000;
+  width: 300px;
+}
+/*=============ADD==========*/
+.add-form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.add-form input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #716e6e;
+  width: 200px;
+}
+
+.add-form button {
+  padding: 10px 20px;
+  background: #009879;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.add-form button:hover {
+  background: #007f67;
+}
+/*==========Speciality===========*/
+.specialists {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 70px;
+  padding: 40px;
+  margin: 50px;
+}
+.specialists h2 {
+  color: aliceblue;
+}
+.specialists div {
+  box-shadow: 0px 4px 5px rgb(50, 59, 118);
+  text-align: center;
+  border-radius: 15px;
+  padding: 20px;
+  background: linear-gradient(110deg, #6fb4d1, #778fdc);
+  border: 5px;
+  transition: transform 1s;
+}
+.specialists div:hover {
+  transform: scale3d(1.1, 1.1, 1.1);
+  border-radius: 30px;
+}
+.specialists a {
+  text-decoration: none;
+}
+.specialists img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+/*______Back Button________*/
+.back-button {
+  display: flex;
+  position: relative;
+  text-decoration: none;
+  color: transparent; /* إخفاء النص بشكل افتراضي */
+}
+
+.back-icon {
+  width: 50px; 
+  height: 50px;
+  display: flex; 
+}
+
+.back-text {
+  position: absolute;
+  left: 100%;
+  font-size: 30px;
+  font-weight: bold;
+  color: #000; 
+  display: none; /* إخفاء النص افتراضيًا */
+}
+
+.back-button:hover .back-text {
+  display: flex; 
+  background: #e9eaf0;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+/*================Doctor's page==========*/
+.child {
+  background: #528cae;
+  justify-items: center;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+  padding: 30px;
+  width: 80%;
+}
+.cards div {
+  text-align: center;
+  border-radius: 20px;
+  padding: 20px;
+  background: linear-gradient(110deg, #6fb4d1, #e9eaf0);
+  border: 5px;
+  color: rgb(39, 65, 105);
+  transform: perspective(800px) rotateX(45deg) scale(0.7);
+  box-shadow: 0 25px 50px rgba(50, 59, 118, 0.3),inset 0 -4px 8px rgba(255, 255, 255, 0.6) ;
+  transition: transform 0.5s ease, box-shadow 0.6s ease;
+  cursor: pointer;
+}
+.cards div:hover{
+  transform: rotateX(0deg) scale(1) translateY(-10px);
+  box-shadow: 0 35px 70px rgba(80, 100, 130, 0.35),inset 0 -6px 10px rgba(255, 255, 255, 0.7) ;
+}
+.cards img{
+  width: 100px;
+  border-radius: 50%;
+}
+
+/*____________PHARMACIES________*/
+.pharmacy {
+  background: linear-gradient(135deg, #5c3a5f, #e9f4ca);
+  justify-items: center;
+}
+.pharma {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+  padding: 30px;
+  width: 80%;
+}
+.pharma div {
+  box-shadow: 0px 4px 5px rgb(50, 59, 118);
+  text-align: center;
+  border-radius: 15px;
+  padding: 20px;
+  background: beige;
+  border: 5px;
+  color: #57305b;
+  cursor: pointer;
+}
+/*========Responsive===========*/
+@media (max-width: 768px) {
+
+    .doctor-card {
+        width: 90%;
+        margin: auto;
+    }
+
+    .cards , .specialists {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+/* For tablets */
+@media (max-width: 992px) {
+    .doctor-card {
+        width: 90%;
+        margin: auto;
+    }
+
+    .cards , .specialists {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
