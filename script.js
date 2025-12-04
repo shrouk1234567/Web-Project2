@@ -92,8 +92,7 @@ function addDoctor() {
 
 // عرض دكتور واحد على الصفحة
 function displayDoctor(doctor) {
-  let card = `
-    <div class="doctor-card" id="doc-${doctor.id}">
+  let card = ` <div class="doctor-card" id="doc-${doctor.id}">
       <img src="images/doctor (1).png">
       <h2 class="doctor-name">${doctor.name}</h2>
       <p>العنوان: ${doctor.address}</p>
@@ -104,7 +103,7 @@ function displayDoctor(doctor) {
     </div>
   `;
 
-  document.getElementById("cardsContainer").innerHTML += card;
+  document.querySelector(".cards").innerHTML += card;
 }
 
 
